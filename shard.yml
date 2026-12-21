@@ -1,0 +1,10 @@
+name: ara3527
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Composition & Framing Storage Estimator — estimates cards and backups for composition frames: gigabytes, per-card load and archive total (ARA 3527, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3527:
+    main: src/main.cr
